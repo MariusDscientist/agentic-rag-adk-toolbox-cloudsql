@@ -4,6 +4,9 @@ Práctica del codelab de Google
 **[Base de datos como herramienta: RAG agente con ADK, MCP Toolbox y Cloud SQL](https://codelabs.developers.google.com/agentic-rag-toolbox-cloudsql?hl=es-419)**,
 hecha en Google Cloud Shell el 2 de diciembre de 2026.
 
+✅ **Resultado:** base de datos con 15 platos y 15 embeddings, MCP Toolbox con 4 herramientas, agente probado en local
+y Toolbox desplegado en Cloud Run. Ver [docs/resultados.md](docs/resultados.md).
+
 Construí un **conserje de restaurante**: un agente de IA (Gemini + Google ADK) que ayuda a explorar el menú,
 da detalles de cada plato, recomienda platos a partir de descripciones en lenguaje natural
 (*"quiero algo picante y cremoso"*) y agrega platos nuevos. El agente **no tiene ni una línea de código de base de datos**:
@@ -49,10 +52,11 @@ Detalle de cada una en [docs/herramientas.md](docs/herramientas.md).
 ├── docs/
 │   ├── paso-a-paso.md        # Bitácora de todo lo que hice, paso por paso
 │   ├── herramientas.md       # Cómo funciona cada herramienta de tools.yaml
+│   ├── resultados.md         # Lo que salió en mi ejecución (logs reales)
 │   └── aprendizajes.md       # Conceptos clave y notas personales
 ├── scripts/
 │   ├── setup_database.sh     # Crea la instancia Cloud SQL, permisos IAM y la base de datos
-│   ├── setup_restaurant_db.py# Crea la tabla, carga 15 platos y genera embeddings en SQL
+│   ├── setup_db.py           # Crea la tabla, carga 15 platos y genera embeddings en SQL
 │   └── verify_seed.py        # Verifica 15/15 platos y 15/15 embeddings
 ├── tools.yaml                # Fuente, modelo de embeddings y 4 herramientas (MCP Toolbox)
 ├── restaurant_agent/
@@ -62,7 +66,7 @@ Detalle de cada una en [docs/herramientas.md](docs/herramientas.md).
 ├── deploy-toolbox/Dockerfile # Imagen del servidor Toolbox para Cloud Run
 ├── Dockerfile                # Imagen del agente ADK para Cloud Run
 ├── .dockerignore
-├── pyproject.toml
+├── pyproject.toml / uv.lock # Dependencias fijadas con uv (Python 3.12)
 └── .env.example
 ```
 

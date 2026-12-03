@@ -3,8 +3,7 @@
 Codelab: *Base de datos como herramienta: RAG agente con ADK, MCP Toolbox y Cloud SQL*.
 Fecha: 2 de diciembre de 2026. Entorno: Google Cloud Shell (editor + terminal).
 
-> Las salidas que aparecen aquí son las que el codelab indica para cada paso.
-> Las capturas de mi propia ejecución van en [`docs/capturas/`](capturas/).
+> Las salidas reales de mi ejecución (sacadas de los logs) están en [resultados.md](resultados.md).
 
 ---
 
@@ -40,7 +39,7 @@ consultas ni embeddings dentro del agente. Todo eso se declara en YAML y lo resu
    3. Da el rol `roles/aiplatform.user` a la cuenta de servicio de la instancia, para que SQL pueda llamar a Vertex AI.
    4. Crea la base `restaurant_db`.
    5. Ejecuta el script de carga de datos.
-3. Escribí [`scripts/setup_restaurant_db.py`](../scripts/setup_restaurant_db.py), que:
+3. Escribí [`scripts/setup_db.py`](../scripts/setup_db.py), que:
    - Se conecta con `cloud-sql-python-connector` (pg8000) usando las credenciales por defecto (ADC).
    - Instala las extensiones `google_ml_integration` (función `embedding()` en SQL) y `vector` (pgvector).
    - Crea la tabla `menu_items` con la columna `description_embedding vector(3072)`.
