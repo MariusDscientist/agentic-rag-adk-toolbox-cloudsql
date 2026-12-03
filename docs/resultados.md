@@ -73,7 +73,23 @@ Service URL: https://toolbox-service-<número-de-proyecto>.us-central1.run.app
 
 La revisión `00002` indica que el servicio se desplegó dos veces (el primer intento se repitió).
 
-## 5. Cambios propios frente al codelab
+## 5. Despliegue del agente y limpieza
+
+El agente `restaurant-agent` también quedó desplegado en Cloud Run (el comando de limpieza lo encontró y lo borró).
+Al final eliminé todos los recursos para no generar costos:
+
+```
+Deleted service [restaurant-agent].
+Deleted service [toolbox-service].
+Deleting Cloud SQL instance...      # restaurant-instance
+# + repositorio cloud-run-source-deploy de Artifact Registry
+```
+
+> Detalle: en una sesión nueva de Cloud Shell hay que volver a cargar las variables
+> (`set -a; source .env; set +a` y `gcloud config set project $GOOGLE_CLOUD_PROJECT`);
+> si no, `gcloud` falla con *You must specify a region* / *The required property [project] is not currently set*.
+
+## 6. Cambios propios frente al codelab
 
 - `scripts/setup_restaurant_db.py` → lo llamé **`scripts/setup_db.py`** (y ajusté `setup_database.sh`).
 - `Dockerfile` del agente:

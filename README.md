@@ -5,7 +5,7 @@ Práctica del codelab de Google
 hecha en Google Cloud Shell el 2 de diciembre de 2026.
 
 ✅ **Resultado:** base de datos con 15 platos y 15 embeddings, MCP Toolbox con 4 herramientas, agente probado en local
-y Toolbox desplegado en Cloud Run. Ver [docs/resultados.md](docs/resultados.md).
+y los dos servicios (`toolbox-service` y `restaurant-agent`) desplegados en Cloud Run. Al terminar borré todos los recursos. Ver [docs/resultados.md](docs/resultados.md).
 
 Construí un **conserje de restaurante**: un agente de IA (Gemini + Google ADK) que ayuda a explorar el menú,
 da detalles de cada plato, recomienda platos a partir de descripciones en lenguaje natural
