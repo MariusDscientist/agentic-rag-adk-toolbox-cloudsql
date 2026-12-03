@@ -79,7 +79,7 @@ echo ""
 echo "[5/5] Seeding database and generating embeddings..."
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-SETUP_SCRIPT="${SCRIPT_DIR}/setup_restaurant_db.py"
+SETUP_SCRIPT="${SCRIPT_DIR}/setup_db.py"
 
 if [ ! -f "$SETUP_SCRIPT" ]; then
   echo "ERROR: Setup script not found: $SETUP_SCRIPT"
