@@ -1,15 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
 # Secretos y configuración local
 .env
 restaurant_agent/.env
-# Binario de MCP Toolbox (se descarga, pesa ~100 MB)
+
+# Binario de MCP Toolbox (~290 MB) y copias para el despliegue
 toolbox
 deploy-toolbox/toolbox
 deploy-toolbox/tools.yaml
-# Python / uv
-.venv/
-__pycache__/
-*.pyc
-# Registros de ejecución
+
+# Datos locales de ADK y registros de ejecución
+.adk/
+restaurant_agent/.adk/
 logs/
+
 # Script de configuración descargado del codelab
 setup_verify_trial_project.sh
