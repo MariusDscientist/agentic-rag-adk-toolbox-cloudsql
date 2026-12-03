@@ -1,0 +1,12 @@
+[project]
+name = "build-agent-adk-toolbox-cloudsql"
+version = "0.1.0"
+description = "Conserje de restaurante con RAG agéntico: ADK + MCP Toolbox for Databases + Cloud SQL (pgvector)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "cloud-sql-python-connector[pg8000]",
+    "python-dotenv",
+    "google-adk==1.29.0",
+    "toolbox-adk==1.0.0",
+]

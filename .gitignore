@@ -1,0 +1,15 @@
+# Secretos y configuración local
+.env
+restaurant_agent/.env
+# Binario de MCP Toolbox (se descarga, pesa ~100 MB)
+toolbox
+deploy-toolbox/toolbox
+deploy-toolbox/tools.yaml
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+# Registros de ejecución
+logs/
+# Script de configuración descargado del codelab
+setup_verify_trial_project.sh
