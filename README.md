@@ -17,11 +17,11 @@ que habla con **Cloud SQL para PostgreSQL** con **pgvector**.
 
 ```mermaid
 flowchart LR
-    U[👤 Comensal] -->|chat| A[Agente ADK<br/>gemini-3.5-flash<br/>Cloud Run]
-    A -->|MCP / HTTP<br/>ToolboxToolset| T[MCP Toolbox for Databases<br/>tools.yaml<br/>Cloud Run]
-    T -->|SQL parametrizado| DB[(Cloud SQL PostgreSQL 17<br/>pgvector + google_ml_integration)]
-    T -->|embeddings de la consulta| E[Vertex AI<br/>gemini-embedding-001]
-    DB -->|embedding&#40;&#41; en SQL| E
+    U["👤 Comensal"] -->|chat| A["Agente ADK<br/>gemini-3.5-flash<br/>Cloud Run"]
+    A -->|"MCP / HTTP<br/>ToolboxToolset"| T["MCP Toolbox for Databases<br/>tools.yaml<br/>Cloud Run"]
+    T -->|"SQL parametrizado"| DB[("Cloud SQL PostgreSQL 17<br/>pgvector + google_ml_integration")]
+    T -->|"embeddings de la consulta"| E["Vertex AI<br/>gemini-embedding-001"]
+    DB -->|"embedding() en SQL"| E
 ```
 
 | Capa | Tecnología | Qué hace |
